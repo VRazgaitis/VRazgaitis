@@ -12,13 +12,13 @@
 
 ## Hi there!
 
-> I'm an **AI Engineer** working on spatial reasoning agents in residential architecture. I got a taste of computational design (architecture / structural engineering / SWE) while designing the Mexico City Airport, and I've been hooked on coding ever since. I work at Higharc, where I turn novel ML research into production-grade services
+> I'm a **Senior AI Engineer** working on spatial reasoning agents in residential architecture. I got a taste of computational design (architecture / structural engineering / SWE) while designing the Mexico City Airport, and I've been hooked on coding ever since. I work at Higharc as an AI Platform tech lead, where I turn novel ML research into production-grade services.
 >
 > _See [Vaidas.ai/about](https://vaidas.ai/about/) for a longer bio_
 
 ## Focus areas
-* **`AI/ML Architectures`** : Transformers, Computer Vision (YOLO/SAM), <- ReAct agents call those microservices as tools
-* **`Agentic Systems`** : Autonomous cloud agents, a2a (GAN-like PR generator-reviewer), agent memory and sub-agents
+* **`AI/ML Architectures`** : Transformers, Computer Vision (YOLO/SAM/VLM) pipelines exposed to agents as toolcalls 
+* **`Agentic Systems`** : Autonomous cloud agents, a2a (GAN-like PR generator-reviewer), agent memory and sub-agent systems
 * **`Infrastructure`** : MLOps, monorepo microservices, high-performance dev tooling (TUIs)
 
 <figure>

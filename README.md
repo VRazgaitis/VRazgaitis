@@ -12,7 +12,7 @@
 
 ## Hi there!
 
-> I'm a **Senior AI Engineer** working on spatial reasoning agents in residential architecture. I got a taste of computational design (architecture / structural engineering / SWE) while designing the Mexico City Airport, and I've been hooked on coding ever since. I work at Higharc as an AI Platform tech lead, where I turn novel ML research into production-grade services.
+> I'm a **Senior AI Engineer** working on spatial reasoning agents in residential architecture. I got a taste of computational design (architecture / structural engineering / SWE) while designing the Mexico City Airport, and I've been hooked on coding ever since. I work at Higharc as an AI Platform tech lead, where I help ML researchers and AI engineers turn the latest and greatest in CV, LLMs, and agent frameworks into production-grade features.
 >
 > _See [Vaidas.ai/about](https://vaidas.ai/about/) for a longer bio_
 

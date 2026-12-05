@@ -12,14 +12,14 @@
 
 ## Hi there!
 
-> I'm a **Senior AI Engineer** working on spatial reasoning agents in residential architecture. I got a taste of computational design (architecture / structural engineering / SWE) while designing the Mexico City Airport, and I've been hooked on coding ever since. I work at Higharc as an AI Platform tech lead, where I help ML researchers and AI engineers turn the latest and greatest in CV, LLMs, and agent frameworks into production-grade features.
+> I'm a **Senior AI Engineer** working on spatial reasoning agents in residential architecture. I got a taste of computational design (architecture / structural engineering / SWE) while designing the Mexico City Airport, and I've been hooked on coding ever since.
 >
-> _See [Vaidas.ai/about](https://vaidas.ai/about/) for a longer bio_
+> I work at Higharc leading an AI Platform team, managing and working with Senior AI Engineers, Platform Engineers, and ML PhD researchers to turn the latest and greatest in CV, LLMs, and agent frameworks into production-grade features. See [Vaidas.ai/about](https://vaidas.ai/about/) for a longer bio.
 
 ## Focus areas
-* **`AI/ML Architectures`** : Transformers, Computer Vision (YOLO/SAM/VLM) pipelines exposed to agents as toolcalls 
-* **`Agentic Systems`** : Autonomous cloud agents, a2a (GAN-like PR generator-reviewer), agent memory and sub-agent systems
-* **`Infrastructure`** : MLOps, monorepo microservices, high-performance dev tooling (TUIs)
+* **`AI/ML Architectures`** : Transformers, Computer Vision (YOLO/SAM/VLM) pipelines to extract structured data from pixels (architectural construction documents) 
+* **`Agentic Systems`** : Autonomous cloud agents, a2a (GAN-like generator-reviewer pairs for code review), agent memory and sub-agent systems
+* **`Infrastructure`** : MLOps, DevOps, monorepo microservices, high-performance dev tooling (TUIs). Whatever it takes to make teams go FAST 🏎️💨
 
 <figure>
   <picture>

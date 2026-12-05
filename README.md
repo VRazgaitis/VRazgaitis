@@ -17,9 +17,9 @@
 > I work at Higharc leading an AI Platform team, managing and working with Senior AI Engineers, Platform Engineers, and ML PhD researchers to turn the latest and greatest in CV, LLMs, and agent frameworks into production-grade features. See [Vaidas.ai/about](https://vaidas.ai/about/) for a longer bio.
 
 ## Focus areas
-* **`AI/ML Architectures`** : Transformers, Computer Vision (YOLO/SAM/VLM) pipelines to extract structured data from pixels (architectural construction documents) 
-* **`Agentic Systems`** : Autonomous cloud agents, a2a (GAN-like generator-reviewer pairs for code review), agent memory and sub-agent systems
-* **`Infrastructure`** : MLOps, DevOps, monorepo microservices, high-performance dev tooling (TUIs). Whatever it takes to make teams go FAST 🏎️💨
+* **`AI/ML Architectures`** : Transformer & Computer Vision-based pipelines to extract structured data from blueprints 
+* **`Agentic Systems`** : Autonomous cloud agents, a2a, agent memory and multi-agent orchestrations
+* **`Infrastructure`** : MLOps, DevOps, high-performant dev tooling (TUIs). Whatever it takes to make teams go FAST 🏎️💨
 
 <figure>
   <picture>
